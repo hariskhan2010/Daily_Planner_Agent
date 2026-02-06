@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Planner Agent</h1>
+            <p>Create your perfect daily schedule with AI assistance</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <h2>Enter Your Daily Activities</h2>
+                <form id="planner-form">
+                    <div class="input-group">
+                        <label for="activities">Activities (separated by commas):</label>
+                        <textarea id="activities" name="activities" rows="5" placeholder="e.g., morning exercise, work meeting, lunch break, project work, gym, dinner, reading"></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="start-time">Start Time:</label>
+                        <input type="time" id="start-time" name="start-time" value="08:00">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="end-time">End Time:</label>
+                        <input type="time" id="end-time" name="end-time" value="20:00">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="preferences">Preferences (optional):</label>
+                        <textarea id="preferences" name="preferences" rows="3" placeholder="e.g., I prefer to do exercise in the morning, meetings should be between 9am-5pm"></textarea>
+                    </div>
+
+                    <button type="submit" id="generate-btn">Generate Schedule</button>
+                </form>
+            </section>
+
+            <section class="output-section">
+                <h2>Your Daily Schedule</h2>
+                <div id="schedule-container">
+                    <p id="placeholder-text">Your generated schedule will appear here...</p>
+                    <div id="schedule-display" class="schedule-display"></div>
+                </div>
+
+                <div class="actions">
+                    <button id="print-btn" disabled>Print Schedule</button>
+                    <button id="save-btn" disabled>Save Schedule</button>
+                </div>
+            </section>
+
+            <div id="loading" class="loading hidden">
+                <p>Generating your personalized schedule with AI...</p>
+                <div class="spinner"></div>
+            </div>
+
+            <div id="error-message" class="error-message hidden"></div>
+        </main>
+
+        <footer>
+            <p>Daily Planner Agent &copy; 2026 | Powered by Gemini AI</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
